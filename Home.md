@@ -113,7 +113,7 @@ Rewards scale with player level:
 ### Section 6 — Loss  
 
 Loss results in forfeiting **a quarter** of your potential winnings.  
-Even in defeat, experience and insight are your rewards.  
+Even in defeat, experience and points are your rewards.  
 
 ---
 
