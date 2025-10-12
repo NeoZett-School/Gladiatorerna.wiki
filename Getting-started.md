@@ -26,3 +26,13 @@ cd C:\path\to\Gladiatorerna
 .\run
 ```
 *If you allocate the folder in explorer, you can just open `run.bat`*
+
+## Troubleshooting
+
+**Python not recognized**: Make sure Python is installed and added to your PATH.
+
+**Dependencies missing**: Currently, the game uses standard Python libraries only.
+
+**Game won’t start**: Ensure you are running main.py from the project root folder.
+
+> Tip: Start with default character and equipment to understand combat mechanics before experimenting with upgrades.
