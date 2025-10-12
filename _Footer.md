@@ -10,5 +10,5 @@
 
 <p align="center">
   <a href="https://github.com/neoostlundzetterberg-svg/Gladiatorerna/issues">Report an issue</a> · 
-  <a href="https://github.com/neoostlundzetterberg-svg/Gladiatorerna/discussions">Join the discussion</a>  
+  <a href="https://github.com/neoostlundzetterberg-svg/Gladiatorerna/milestones">See the next milestones</a>  
 </p>
