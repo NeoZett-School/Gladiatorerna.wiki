@@ -15,6 +15,7 @@ This page tracks the planned features, improvements, and updates.
 ## Future Features
 - More characters with unique abilities
 - More weapons and armor
+- Fire and other progressive damage
 - Special arenas and environmental effects
 - Dynamic enemy AI enhancements
 - Achievements, unlockables, and high-score tracking
