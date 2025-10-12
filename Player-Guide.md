@@ -10,13 +10,17 @@ This guide explains player mechanics and strategies. Keep in mind: the game is s
 
 ## 🗡️ Characters
 
-- **Default:** Jim  
-- **Specializations:** Each character has unique abilities and stat distributions.  
+Jim: (Default)
+- **Specializations:** Normal and fit.  
 - **Stats Overview:**  
-  - 💖 Health  
-  - 🛡️ Protection  
-  - ⚔️ Strength  
-  - Other attributes will be introduced as the game evolves.
+  - 💖 100 Health  
+  - ⚔️ 10 Strength  
+
+Tessa:
+- **Specializations:** Takes a lot of hits, but does less damage.
+- **Stats Overview:**
+  - 💖 150 Health
+  - ⚔️ 5 Strength
 
 > Tip: Start with Jim to learn the basics, then explore other characters when they become available.
 
@@ -29,7 +33,7 @@ Earn **EXP** by winning fights and completing challenges. Leveling up grants bon
 | Stat Upgrade | Effect |
 |--------------|--------|
 | Max Health | +25% |
-| Healing Speed | -25% (minimum 25% of base healing time) |
+| Healing Speed | +25% (minimum 25% of base healing time) |
 | Damage | +25% |
 
 > 🔹 **Strategy:** Prioritize leveling to increase survivability and damage output — it makes tough fights more manageable.
@@ -39,7 +43,7 @@ Earn **EXP** by winning fights and completing challenges. Leveling up grants bon
 ## ⚔️ Combat Tips
 
 - Health gradually regenerates toward your max health over time.  
-- Armor contributes to **Protection** and increases max health temporarily. Damage only affects health when armor is fully broken.  
+- Armor contributes to **Protection** and increases max health. Damage only affects health when armor is fully broken.  
 - Both armor and weapons **regain durability** over time — timing your attacks is key.  
 
 > ⚠️ **Pro Tip:** Weapons are often more critical than armor. Efficient weapon use can turn the tide of battle, while ignoring durability may slow you down.  
